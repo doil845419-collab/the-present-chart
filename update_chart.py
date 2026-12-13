@@ -1,6 +1,7 @@
 import os
 import json
 import math
+import time
 from datetime import datetime, timedelta, timezone
 from googleapiclient.discovery import build
 from google import genai
@@ -22,6 +23,7 @@ SEARCH_QUERIES = [
 ]
 
 class SongMetadata(BaseModel):
+    idx: int
     is_valid_song: bool
     title: str
     artist: str
@@ -29,6 +31,9 @@ class SongMetadata(BaseModel):
     is_seasonal: bool
     is_melon_popular: bool
     note: str
+
+class BatchSongMetadata(BaseModel):
+    items: list[SongMetadata]
 
 def get_current_season_kr(month: int) -> str:
     if 3 <= month <= 5:
@@ -51,7 +56,7 @@ def fetch_youtube_videos():
             type="video",
             order="viewCount",
             publishedAfter=published_after,
-            maxResults=35,
+            maxResults=40,
             regionCode="KR"
         )
         res = req.execute()
@@ -87,29 +92,43 @@ def fetch_youtube_videos():
     for v in video_map.values():
         v["subs"] = channel_subs.get(v["channel_id"], 0)
 
-    return [v for v in video_map.values() if v.get("views", 0) >= 5000]
+    filtered = [v for v in video_map.values() if v.get("views", 0) >= 3000]
+    filtered.sort(key=lambda x: x["views"], reverse=True)
+    return filtered[:200]
 
-def analyze_song_with_ai(raw_title: str, current_season: str) -> SongMetadata:
+def analyze_batch_with_ai(batch: list[dict], current_season: str) -> dict[int, SongMetadata]:
+    lines = "\n".join(f"{i}: {v['raw_title']}" for i, v in enumerate(batch))
     prompt = f"""
-    유튜브 영상 제목: "{raw_title}"
     현재 계절: {current_season}
+    아래 번호별 유튜브 영상 제목을 각각 분석해 items 배열로 반환하세요.
+    1) idx: 입력된 번호 그대로
+    2) is_valid_song: 노래 커버(Cover) 또는 버스킹 라이브 단일곡이면 true (메들리/광고/브이로그/토크/쇼츠 모음이면 false)
+    3) title, artist: 표준화된 '곡 제목'과 '원곡 가수명'
+    4) tags: 반드시 다음 중에서만 선택: ["남자 솔로", "여자 솔로", "아이돌 · 그룹", "밴드 · 어쿠스틱", "듀엣 · 팀 합창"]
+    5) is_seasonal: 현재 계절({current_season})과 어울리는 시즌 대표곡이면 true
+    6) is_melon_popular: 최근 1년 내 한국 멜론(Melon) 차트 상위권 및 노래방/스트리밍 인기곡이면 true
+    7) note: 버스킹/커버 선곡 특징 한 줄 요약 (한국어 35자 이내)
 
-    위 유튜브 영상이 노래 커버(Cover) 또는 버스킹 라이브 영상인지 판별하고,
-    1) 표준화된 '곡 제목'과 '원곡 가수명'을 추출하세요. (메들리/광고/브이로그/토크 영상이면 is_valid_song=false)
-    2) tags는 반드시 다음 중 해당하는 것만 고르세요: ["남자 솔로", "여자 솔로", "아이돌 · 그룹", "밴드 · 어쿠스틱", "듀엣 · 팀 합창"]
-    3) is_seasonal: 현재 계절({current_season})과 어울리는 시즌 대표곡이면 true
-    4) is_melon_popular: 최근 1년 내 한국 멜론(Melon) 차트 상위권 및 노래방/스트리밍 인기곡이면 true
-    5) note: 버스킹/커버 선곡 특징 한 줄 요약 (한국어 35자 이내)
+    영상 목록:
+    {lines}
     """
-    response = ai_client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=prompt,
-        config={
-            "response_mime_type": "application/json",
-            "response_schema": SongMetadata,
-        },
-    )
-    return SongMetadata.model_validate_json(response.text)
+    for attempt in range(4):
+        try:
+            response = ai_client.models.generate_content(
+                model="gemini-3.5-flash-lite",
+                contents=prompt,
+                config={
+                    "response_mime_type": "application/json",
+                    "response_schema": BatchSongMetadata,
+                },
+            )
+            parsed = BatchSongMetadata.model_validate_json(response.text)
+            return {item.idx: item for item in parsed.items}
+        except Exception as e:
+            wait = 12 * (attempt + 1)
+            print(f"Batch retry {attempt + 1} after {wait}s due to: {e}")
+            time.sleep(wait)
+    return {}
 
 def main():
     now_kst = datetime.now(timezone(timedelta(hours=9)))
@@ -117,10 +136,13 @@ def main():
     videos = fetch_youtube_videos()
 
     song_groups = {}
-    for v in videos:
-        try:
-            meta = analyze_song_with_ai(v["raw_title"], current_season)
-            if not meta.is_valid_song or not meta.title or not meta.artist:
+    batch_size = 25
+    for start in range(0, len(videos), batch_size):
+        batch = videos[start:start + batch_size]
+        meta_map = analyze_batch_with_ai(batch, current_season)
+        for i, v in enumerate(batch):
+            meta = meta_map.get(i)
+            if not meta or not meta.is_valid_song or not meta.title or not meta.artist:
                 continue
 
             key = f"{meta.title.strip().lower()}__{meta.artist.strip().lower()}"
@@ -153,8 +175,8 @@ def main():
                 g["has_recent"] = True
             if sub_mult > 1.0:
                 g["has_big_channel"] = True
-        except Exception as e:
-            print(f"Skip video {v['raw_title']}: {e}")
+
+        time.sleep(5)
 
     ranked_list = []
     for g in song_groups.values():
