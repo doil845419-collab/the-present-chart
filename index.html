@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BUSKING & COVER TREND TOP 50</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    :root {
+      --bg-base: #070709;
+      --bg-surface: #0f1014;
+      --bg-elevated: #16181f;
+      --gold-light: #f3e09d;
+      --gold-main: #d4af37;
+      --gold-dark: #9c7a1c;
+      --gold-border: rgba(212, 175, 55, 0.24);
+      --gold-glow: rgba(212, 175, 55, 0.12);
+      --text-primary: #f5f5f7;
+      --text-secondary: #a1a1aa;
+      --text-muted: #6e6e77;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.09) 0%, transparent 55%),
+        linear-gradient(180deg, #070709 0%, #0b0c10 100%);
+      color: var(--text-primary);
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 48px 20px 80px; }
+    header { text-align: center; padding-bottom: 36px; border-bottom: 1px solid var(--border-subtle); margin-bottom: 28px; }
+    .eyebrow { font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.28em; color: var(--gold-main); text-transform: uppercase; margin-bottom: 14px; }
+    h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(32px, 5vw, 52px); font-weight: 700; letter-spacing: 0.04em; line-height: 1.12; background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold-main) 52%, var(--gold-dark) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 14px; }
+    .subtitle { font-size: 14px; color: var(--text-secondary); max-width: 540px; margin: 0 auto 22px; }
+    .meta-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; align-items: center; }
+    .meta-pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px; background: var(--bg-surface); border: 1px solid var(--border-subtle); font-size: 12px; color: var(--text-secondary); }
+    .meta-pill.season { border-color: var(--gold-border); color: var(--gold-light); background: rgba(212, 175, 55, 0.06); }
+    .formula-btn { cursor: pointer; padding: 6px 14px; border-radius: 999px; background: transparent; border: 1px solid var(--gold-border); color: var(--gold-main); font-size: 12px; font-weight: 600; transition: all 0.2s ease; }
+    .formula-btn:hover { background: var(--gold-glow); color: var(--gold-light); }
+    .formula-panel { display: none; margin: 18px auto 0; max-width: 680px; padding: 18px 20px; background: var(--bg-surface); border: 1px solid var(--gold-border); border-radius: 14px; text-align: left; font-size: 13px; color: var(--text-secondary); }
+    .formula-panel.open { display: block; }
+    .formula-panel h3 { font-size: 13px; color: var(--gold-light); margin-bottom: 8px; }
+    .formula-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; margin-top: 10px; }
+    .formula-item { background: var(--bg-elevated); padding: 8px 12px; border-radius: 8px; font-size: 12px; }
+    .formula-item strong { color: var(--gold-main); }
+    .controls { display: flex; flex-direction: column; gap: 14px; margin-bottom: 30px; }
+    .search-wrap { position: relative; }
+    .search-input { width: 100%; padding: 13px 18px 13px 42px; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 12px; color: var(--text-primary); font-size: 14px; outline: none; transition: border-color 0.2s; }
+    .search-input:focus { border-color: var(--gold-main); }
+    .search-icon { position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 14px; }
+    .filter-bar { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+    .filter-bar::-webkit-scrollbar { display: none; }
+    .filter-btn { flex-shrink: 0; cursor: pointer; padding: 8px 16px; border-radius: 999px; background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-secondary); font-size: 13px; font-weight: 500; transition: all 0.2s ease; }
+    .filter-btn:hover { border-color: var(--gold-border); color: var(--text-primary); }
+    .filter-btn.active { background: linear-gradient(135deg, var(--gold-light), var(--gold-main)); color: #09090b; border-color: transparent; font-weight: 700; }
+    .status-line { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--text-muted); margin-bottom: 16px; }
+    .podium { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 24px; }
+    @media (max-width: 720px) { .podium { grid-template-columns: 1fr; } }
+    .podium-card { background: linear-gradient(160deg, var(--bg-elevated) 0%, var(--bg-surface) 100%); border: 1px solid var(--gold-border); border-radius: 16px; padding: 20px; cursor: pointer; transition: transform 0.2s ease, border-color 0.2s ease; position: relative; overflow: hidden; }
+    .podium-card:hover { transform: translateY(-2px); border-color: var(--gold-main); }
+    .podium-card.rank-1 { border-color: rgba(243, 224, 157, 0.55); box-shadow: 0 10px 30px rgba(212, 175, 55, 0.08); }
+    .podium-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .podium-rank { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 700; color: var(--gold-light); line-height: 1; }
+    .mult-badge { font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: rgba(212, 175, 55, 0.14); color: var(--gold-light); border: 1px solid var(--gold-border); }
+    .song-title { font-size: 17px; font-weight: 700; color: var(--text-primary); margin-bottom: 4px; }
+    .song-artist { font-size: 13px; color: var(--text-secondary); margin-bottom: 12px; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag { font-size: 11px; padding: 3px 9px; border-radius: 6px; background: rgba(255, 255, 255, 0.05); color: var(--text-secondary); }
+    .chart-list { display: flex; flex-direction: column; gap: 8px; }
+    .chart-row { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 14px 18px; cursor: pointer; transition: border-color 0.2s, background 0.2s; }
+    .chart-row:hover { border-color: var(--gold-border); background: var(--bg-elevated); }
+    .row-main { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 12px; }
+    .row-rank { font-family: 'Montserrat', sans-serif; font-size: 16px; font-weight: 700; color: var(--gold-main); text-align: center; }
+    .row-subrank { display: block; font-size: 10px; font-weight: 400; color: var(--text-muted); }
+    .row-info .title { font-size: 15px; font-weight: 600; color: var(--text-primary); }
+    .row-info .artist { font-size: 13px; color: var(--text-secondary); margin-top: 2px; }
+    .row-right { display: flex; align-items: center; gap: 10px; }
+    .detail-box { display: none; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border-subtle); font-size: 12px; color: var(--text-secondary); }
+    .detail-box.open { display: block; }
+    .badge-list { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+    .weight-chip { padding: 2px 8px; border-radius: 4px; background: rgba(212, 175, 55, 0.1); color: var(--gold-light); font-size: 11px; }
+    .empty-state { text-align: center; padding: 60px 20px; color: var(--text-muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">VOCAL &amp; LIVE TREND INDEX</div>
+      <h1>BUSKING &amp; COVER TREND TOP 50</h1>
+      <p class="subtitle">유튜브 버스킹·커버 조회수와 채널 영향력, 계절성, 멜론 차트 화제성을 종합 반영한 주간 선곡 트렌드 인덱스</p>
+      <div class="meta-bar">
+        <span class="meta-pill" id="updated-at">업데이트: 매주 월요일 09:00 자동 갱신</span>
+        <span class="meta-pill season" id="season-pill">현재 계절 가중치 적용중</span>
+        <button class="formula-btn" id="toggle-formula">가중치 산출 기준</button>
+      </div>
+      <div class="formula-panel" id="formula-panel">
+        <h3>6중 가중치 점수 산출 공식</h3>
+        <p>기본 조회수 점수 × 기간 × 채널 규모 × 중복 커버 × 계절 특화 × 멜론 차트 화제성</p>
+        <div class="formula-grid">
+          <div class="formula-item"><strong>최근성:</strong> 2~3달 내 1.2x / 그 외 1.0x</div>
+          <div class="formula-item"><strong>채널 규모:</strong> 구독자 10만 이상 1.3x</div>
+          <div class="formula-item"><strong>중복 커버:</strong> 2팀 이상 다수 커버 1.5x</div>
+          <div class="formula-item"><strong>계절 특화:</strong> 현재 시즌 대표곡 1.1x</div>
+          <div class="formula-item"><strong>멜론 차트:</strong> 최근 1년 내 인기곡 1.1x</div>
+        </div>
+      </div>
+    </header>
+    <section class="controls">
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input type="text" id="search-input" class="search-input" placeholder="곡 제목 또는 가수명 검색..." />
+      </div>
+      <div class="filter-bar" id="filter-bar">
+        <button class="filter-btn active" data-filter="ALL">전체 (TOP 50)</button>
+        <button class="filter-btn" data-filter="남자 솔로">남자 솔로</button>
+        <button class="filter-btn" data-filter="여자 솔로">여자 솔로</button>
+        <button class="filter-btn" data-filter="아이돌 · 그룹">아이돌 · 그룹</button>
+        <button class="filter-btn" data-filter="밴드 · 어쿠스틱">밴드 · 어쿠스틱</button>
+        <button class="filter-btn" data-filter="듀엣 · 팀 합창">듀엣 · 팀 합창</button>
+        <button class="filter-btn" data-filter="계절 특화">계절 특화 (1.1x)</button>
+      </div>
+    </section>
+    <div class="status-line">
+      <span id="filter-status">표시 기준: 전체 순위</span>
+      <span id="count-status">총 0곡</span>
+    </div>
+    <div class="podium" id="podium"></div>
+    <div class="chart-list" id="chart-list"></div>
+  </div>
+  <script>
+    const FALLBACK_SONGS = [
+      { rank: 1, title: "그대를 사랑한단 말", artist: "로이킴", tags: ["남자 솔로", "계절 특화"], mult: "2.83x", badges: ["최근(1.2x)", "대형(1.3x)", "다수(1.5x)", "계절(1.1x)", "멜론(1.1x)"], note: "최신 발라드 신곡과 겨울 감성이 결합된 최상위 커버곡" },
+      { rank: 2, title: "입춘", artist: "한로로", tags: ["여자 솔로"], mult: "2.57x", badges: ["최근(1.2x)", "대형(1.3x)", "다수(1.5x)", "멜론(1.1x)"], note: "인디·밴드 신에서 폭발적으로 커버되는 여성 보컬 대표곡" },
+      { rank: 3, title: "눈사람", artist: "정승환", tags: ["남자 솔로", "계절 특화"], mult: "2.36x", badges: ["대형(1.3x)", "다수(1.5x)", "계절(1.1x)", "멜론(1.1x)"], note: "겨울 야외 버스킹 및 감성 보컬 채널 부동의 스테디셀러" }
+    ];
+    let allSongs = [];
+    let currentFilter = "ALL";
+    let searchQuery = "";
+    function detectSeasonText() {
+      const m = new Date().getMonth() + 1;
+      if (m >= 3 && m <= 5) return "봄 시즌 (3~5월) 1.1x 적용중";
+      if (m >= 6 && m <= 8) return "여름 시즌 (6~8월) 1.1x 적용중";
+      if (m >= 9 && m <= 11) return "가을 시즌 (9~11월) 1.1x 적용중";
+      return "겨울 시즌 (12~2월) 1.1x 적용중";
+    }
+    async function loadChartData() {
+      document.getElementById("season-pill").textContent = detectSeasonText();
+      try {
+        const res = await fetch("./ranking.json?t=" + Date.now());
+        if (!res.ok) throw new Error("No JSON");
+        const data = await res.json();
+        if (data && Array.isArray(data.songs) && data.songs.length > 0) {
+          allSongs = data.songs;
+          if (data.updated_at) document.getElementById("updated-at").textContent = "최근 업데이트: " + data.updated_at;
+          if (data.season) document.getElementById("season-pill").textContent = data.season + " 1.1x 적용중";
+        } else {
+          allSongs = FALLBACK_SONGS;
+        }
+      } catch (e) {
+        allSongs = FALLBACK_SONGS;
+      }
+      render();
+    }
+    function render() {
+      const filtered = allSongs.filter(song => {
+        const matchTag = currentFilter === "ALL" || (song.tags && song.tags.includes(currentFilter));
+        const q = searchQuery.trim().toLowerCase();
+        const matchQuery = !q || song.title.toLowerCase().includes(q) || song.artist.toLowerCase().includes(q);
+        return matchTag && matchQuery;
+      });
+      document.getElementById("filter-status").textContent =
+        currentFilter === "ALL" ? "표시 기준: 전체 순위" : `표시 기준: ${currentFilter} 재정렬`;
+      document.getElementById("count-status").textContent = `총 ${filtered.length}곡`;
+      const podiumEl = document.getElementById("podium");
+      const listEl = document.getElementById("chart-list");
+      podiumEl.innerHTML = "";
+      listEl.innerHTML = "";
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<div class="empty-state">조건에 일치하는 곡이 없습니다.</div>`;
+        return;
+      }
+      const showPodium = searchQuery.trim() === "" && filtered.length >= 3;
+      const podiumItems = showPodium ? filtered.slice(0, 3) : [];
+      const listItems = showPodium ? filtered.slice(3) : filtered;
+      podiumItems.forEach((song, idx) => {
+        const displayRank = idx + 1;
+        const card = document.createElement("div");
+        card.className = `podium-card rank-${displayRank}`;
+        card.innerHTML = `
+          <div class="podium-top">
+            <span class="podium-rank">#${displayRank}</span>
+            <span class="mult-badge">${song.mult}</span>
+          </div>
+          <div class="song-title">${song.title}</div>
+          <div class="song-artist">${song.artist}${currentFilter !== "ALL" ? ` · 종합 ${song.rank}위` : ""}</div>
+          <div class="tag-row">${(song.tags || []).map(t => `<span class="tag">${t}</span>`).join("")}</div>
+          <div class="detail-box">
+            <div class="badge-list">${(song.badges || []).map(b => `<span class="weight-chip">${b}</span>`).join("")}</div>
+            <div>${song.note || ""}</div>
+          </div>
+        `;
+        card.addEventListener("click", () => card.querySelector(".detail-box").classList.toggle("open"));
+        podiumEl.appendChild(card);
+      });
+      listItems.forEach((song, idx) => {
+        const displayRank = showPodium ? idx + 4 : idx + 1;
+        const row = document.createElement("div");
+        row.className = "chart-row";
+        row.innerHTML = `
+          <div class="row-main">
+            <div class="row-rank">${displayRank}${currentFilter !== "ALL" ? `<span class="row-subrank">종합 ${song.rank}위</span>` : ""}</div>
+            <div class="row-info">
+              <div class="title">${song.title}</div>
+              <div class="artist">${song.artist}</div>
+            </div>
+            <div class="row-right">
+              <div class="tag-row">${(song.tags || []).slice(0, 2).map(t => `<span class="tag">${t}</span>`).join("")}</div>
+              <span class="mult-badge">${song.mult}</span>
+            </div>
+          </div>
+          <div class="detail-box">
+            <div class="badge-list">${(song.badges || []).map(b => `<span class="weight-chip">${b}</span>`).join("")}</div>
+            <div>${song.note || ""}</div>
+          </div>
+        `;
+        row.addEventListener("click", () => row.querySelector(".detail-box").classList.toggle("open"));
+        listEl.appendChild(row);
+      });
+    }
+    document.getElementById("filter-bar").addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-btn");
+      if (!btn) return;
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      currentFilter = btn.dataset.filter;
+      render();
+    });
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      render();
+    });
+    document.getElementById("toggle-formula").addEventListener("click", () => {
+      document.getElementById("formula-panel").classList.toggle("open");
+    });
+    loadChartData();
+  </script>
+</body>
+</html>
