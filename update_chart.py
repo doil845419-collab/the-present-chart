@@ -102,7 +102,7 @@ def analyze_song_with_ai(raw_title: str, current_season: str) -> SongMetadata:
     5) note: 버스킹/커버 선곡 특징 한 줄 요약 (한국어 35자 이내)
     """
     response = ai_client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
         config={
             "response_mime_type": "application/json",
