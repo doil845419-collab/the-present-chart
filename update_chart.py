@@ -22,6 +22,11 @@ SEARCH_QUERIES = [
     "거리노래방 레전드"
 ]
 
+INVALID_WORDS = (
+    "unknown", "n/a", "none", "null",
+    "미확인", "미확인 곡", "미상", "알 수 없음", "제목 없음", "가수 미상"
+)
+
 class SongMetadata(BaseModel):
     idx: int
     is_valid_song: bool
@@ -34,6 +39,12 @@ class SongMetadata(BaseModel):
 
 class BatchSongMetadata(BaseModel):
     items: list[SongMetadata]
+
+def is_invalid_name(value: str) -> bool:
+    cleaned = (value or "").strip().lower()
+    if not cleaned:
+        return True
+    return any(w in cleaned for w in INVALID_WORDS)
 
 def get_current_season_kr(month: int) -> str:
     if 3 <= month <= 5:
@@ -65,8 +76,10 @@ def fetch_youtube_videos():
             if vid not in video_map:
                 video_map[vid] = {
                     "video_id": vid,
+                    "url": f"https://www.youtube.com/watch?v={vid}",
                     "raw_title": item["snippet"]["title"],
                     "channel_id": item["snippet"]["channelId"],
+                    "channel_title": item["snippet"].get("channelTitle", ""),
                     "published_at": item["snippet"]["publishedAt"]
                 }
 
@@ -97,17 +110,22 @@ def fetch_youtube_videos():
     return filtered[:200]
 
 def analyze_batch_with_ai(batch: list[dict], current_season: str) -> dict[int, SongMetadata]:
-    lines = "\n".join(f"{i}: {v['raw_title']}" for i, v in enumerate(batch))
+    lines = "\n".join(
+        f"{i}: [제목] {v['raw_title']} / [업로드 채널] {v['channel_title']}"
+        for i, v in enumerate(batch)
+    )
     prompt = f"""
     현재 계절: {current_season}
-    아래 번호별 유튜브 영상 제목을 각각 분석해 items 배열로 반환하세요.
+    아래 번호별 유튜브 영상 정보를 분석해 items 배열로 반환하세요.
     1) idx: 입력된 번호 그대로
-    2) is_valid_song: 노래 커버(Cover) 또는 버스킹 라이브 단일곡이면 true (메들리/광고/브이로그/토크/쇼츠 모음이면 false)
-    3) title, artist: 표준화된 '곡 제목'과 '원곡 가수명'
+    2) is_valid_song: 노래 커버(Cover) 또는 버스킹 라이브 단일곡이면 true (메들리/광고/브이로그/토크/모음이면 false)
+       곡 제목이나 원곡 가수명을 정확히 특정할 수 없으면 절대 Unknown/미확인으로 채우지 말고 is_valid_song=false로 설정하세요.
+    3) title: 표준화된 곡 제목
+       artist: 반드시 커버 유튜버나 업로드 채널명이 아닌 '원곡자(원곡을 발표한 원가수/원밴드/원그룹)' 이름만 기입하세요.
     4) tags: 반드시 다음 중에서만 선택: ["남자 솔로", "여자 솔로", "아이돌 · 그룹", "밴드 · 어쿠스틱", "듀엣 · 팀 합창"]
     5) is_seasonal: 현재 계절({current_season})과 어울리는 시즌 대표곡이면 true
     6) is_melon_popular: 최근 1년 내 한국 멜론(Melon) 차트 상위권 및 노래방/스트리밍 인기곡이면 true
-    7) note: 버스킹/커버 선곡 특징 한 줄 요약 (한국어 35자 이내)
+    7) note: 곡 분위기와 보컬·버스킹 선곡 포인트를 담은 간단한 곡 설명 (한국어 1~2문장, 75자 이내)
 
     영상 목록:
     {lines}
@@ -142,10 +160,17 @@ def main():
         meta_map = analyze_batch_with_ai(batch, current_season)
         for i, v in enumerate(batch):
             meta = meta_map.get(i)
-            if not meta or not meta.is_valid_song or not meta.title or not meta.artist:
+            if (
+                not meta
+                or not meta.is_valid_song
+                or is_invalid_name(meta.title)
+                or is_invalid_name(meta.artist)
+            ):
                 continue
 
-            key = f"{meta.title.strip().lower()}__{meta.artist.strip().lower()}"
+            clean_title = meta.title.strip()
+            clean_artist = meta.artist.strip()
+            key = f"{clean_title.lower()}__{clean_artist.lower()}"
             pub_date = datetime.fromisoformat(v["published_at"].replace("Z", "+00:00"))
             days_ago = (datetime.now(timezone.utc) - pub_date).days
 
@@ -154,10 +179,17 @@ def main():
             sub_mult = 1.3 if v["subs"] >= 100000 else 1.0
             video_score = base_score * recency_mult * sub_mult
 
+            cover_entry = {
+                "url": v["url"],
+                "channel": v["channel_title"],
+                "views": v["views"],
+                "subs": v["subs"]
+            }
+
             if key not in song_groups:
                 song_groups[key] = {
-                    "title": meta.title.strip(),
-                    "artist": meta.artist.strip(),
+                    "title": clean_title,
+                    "artist": clean_artist,
                     "tags": meta.tags or ["남자 솔로"],
                     "is_seasonal": meta.is_seasonal,
                     "is_melon_popular": meta.is_melon_popular,
@@ -165,8 +197,16 @@ def main():
                     "channels": set(),
                     "has_recent": False,
                     "has_big_channel": False,
-                    "raw_score_sum": 0.0
+                    "raw_score_sum": 0.0,
+                    "top_view_cover": cover_entry,
+                    "top_sub_cover": cover_entry
                 }
+            else:
+                g_cur = song_groups[key]
+                if cover_entry["views"] > g_cur["top_view_cover"]["views"]:
+                    g_cur["top_view_cover"] = cover_entry
+                if cover_entry["subs"] > g_cur["top_sub_cover"]["subs"]:
+                    g_cur["top_sub_cover"] = cover_entry
 
             g = song_groups[key]
             g["channels"].add(v["channel_id"])
@@ -208,6 +248,8 @@ def main():
             "mult": f"{total_mult:.2f}x",
             "badges": badges,
             "note": g["note"],
+            "top_view_cover": g["top_view_cover"],
+            "top_sub_cover": g["top_sub_cover"],
             "final_score": final_score
         })
 
