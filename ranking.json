@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 09:37 KST",
+  "updated_at": "2026-12-27 09:42 KST",
   "season": "겨울 (12~2월)",
   "songs": [
     {
@@ -14,54 +14,53 @@
         "대형(1.3x)",
         "다수(1.5x)"
       ],
-      "note": "아이돌 지망생들의 풋풋한 에너지가 돋보이는 라이브 무대입니다.",
+      "note": "신예 아이돌 지망생들의 풋풋하고 에너제틱한 라이브 커버 무대",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=xoMpFlmfs1E",
         "channel": "WINDFALL FANCAM",
-        "views": 7384746,
-        "subs": 30600
+        "views": 8180948,
+        "subs": 31500
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=GlsQXF-RIQA",
-        "channel": "4X4 CREW [포바이포 크루]",
-        "views": 317992,
-        "subs": 713000
+        "url": "https://www.youtube.com/watch?v=ZhJRckmkp2Y",
+        "channel": "Mhz 므흐즈: MBC RADIO",
+        "views": 4752512,
+        "subs": 902000
       },
       "rank": 1
     },
     {
-      "title": "만찬가",
-      "artist": "tuki",
+      "title": "연애의 조건",
+      "artist": "투어스",
       "tags": [
-        "여자 솔로"
+        "아이돌 · 그룹"
       ],
-      "mult": "2.57x",
+      "mult": "1.72x",
       "badges": [
         "최근(1.2x)",
         "대형(1.3x)",
-        "다수(1.5x)",
         "멜론(1.1x)"
       ],
-      "note": "맑고 깨끗한 미성이 돋보이는 인기 일본 곡 라이브입니다.",
+      "note": "청량하고 상큼한 분위기의 보이그룹 무대 직캠 영상임",
       "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=ASQzWFGKY5s",
-        "channel": "썰미닛",
-        "views": 5678745,
-        "subs": 43800
+        "url": "https://www.youtube.com/watch?v=SMwdcuPJn68",
+        "channel": "KBS Kpop",
+        "views": 13093427,
+        "subs": 10500000
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=QsqQRGR_bcQ",
-        "channel": "IVE",
-        "views": 3535251,
-        "subs": 5500000
+        "url": "https://www.youtube.com/watch?v=SMwdcuPJn68",
+        "channel": "KBS Kpop",
+        "views": 13093427,
+        "subs": 10500000
       },
       "rank": 2
     },
     {
-      "title": "Drowning",
-      "artist": "WOODZ",
+      "title": "어디에도",
+      "artist": "엠씨더맥스",
       "tags": [
-        "여자 솔로"
+        "밴드 · 어쿠스틱"
       ],
       "mult": "2.57x",
       "badges": [
@@ -70,20 +69,46 @@
         "다수(1.5x)",
         "멜론(1.1x)"
       ],
-      "note": "애절한 감성과 깊은 여운을 남기는 감성 발라드 커버입니다.",
+      "note": "애절한 감성과 극상의 고음역대가 돋보이는 명품 발라드 라이브",
       "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=46GrDgt2Vqc",
+        "url": "https://www.youtube.com/watch?v=T1RlZ_9cqSs",
         "channel": "음소개",
-        "views": 3996989,
-        "subs": 38300
+        "views": 6263486,
+        "subs": 39300
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=idNgebULN4w",
-        "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 40827,
-        "subs": 2330000
+        "url": "https://www.youtube.com/watch?v=tmYJIxPJjz8",
+        "channel": "잠골버스",
+        "views": 328459,
+        "subs": 1030000
       },
       "rank": 3
+    },
+    {
+      "title": "귀귀・강강술래",
+      "artist": "ABM",
+      "tags": [
+        "아이돌 · 그룹"
+      ],
+      "mult": "1.56x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)"
+      ],
+      "note": "보컬로이드 보디가 특징인 독특한 스타일의 곡임",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=cCpBqHKPh-E",
+        "channel": "AnythingBecomeMoe",
+        "views": 9834469,
+        "subs": 1280000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=cCpBqHKPh-E",
+        "channel": "AnythingBecomeMoe",
+        "views": 9834469,
+        "subs": 1280000
+      },
+      "rank": 4
     },
     {
       "title": "히로인",
@@ -92,58 +117,30 @@
         "남자 솔로",
         "계절 특화"
       ],
-      "mult": "1.89x",
+      "mult": "1.72x",
       "badges": [
         "최근(1.2x)",
         "대형(1.3x)",
-        "계절(1.1x)",
-        "멜론(1.1x)"
+        "계절(1.1x)"
       ],
-      "note": "겨울 감성을 자극하는 대표적인 밴드 발라드 곡입니다.",
+      "note": "겨울 감성과 서정적인 멜로디가 어우러진 대표적인 윈터송",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=nd3hpJ4oMpU",
         "channel": "동네친구 강나미 [Kangnami]",
-        "views": 6872523,
+        "views": 7270245,
         "subs": 1600000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=nd3hpJ4oMpU",
         "channel": "동네친구 강나미 [Kangnami]",
-        "views": 6872523,
+        "views": 7270245,
         "subs": 1600000
-      },
-      "rank": 4
-    },
-    {
-      "title": "서른 즈음에",
-      "artist": "김광석",
-      "tags": [
-        "남자 솔로"
-      ],
-      "mult": "2.34x",
-      "badges": [
-        "최근(1.2x)",
-        "대형(1.3x)",
-        "다수(1.5x)"
-      ],
-      "note": "박진영의 깊은 감성과 호소력으로 재탄생한 명곡 무대입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=RK_wYRy-5TI",
-        "channel": "KBS Kpop",
-        "views": 2280423,
-        "subs": 10500000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=RK_wYRy-5TI",
-        "channel": "KBS Kpop",
-        "views": 2280423,
-        "subs": 10500000
       },
       "rank": 5
     },
     {
       "title": "사쿠란보",
-      "artist": "오츠아이 히로미",
+      "artist": "오오츠카 아이",
       "tags": [
         "여자 솔로"
       ],
@@ -152,17 +149,17 @@
         "최근(1.2x)",
         "대형(1.3x)"
       ],
-      "note": "상큼하고 경쾌한 분위기의 J-POP 리메이크 커버입니다.",
+      "note": "귀엽고 경쾌한 멜로디가 돋보이는 J-POP 리메이크 곡",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=S5dTQf2y3iA",
         "channel": "동네친구 강나미 [Kangnami]",
-        "views": 7000755,
+        "views": 7594438,
         "subs": 1600000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=S5dTQf2y3iA",
         "channel": "동네친구 강나미 [Kangnami]",
-        "views": 7000755,
+        "views": 7594438,
         "subs": 1600000
       },
       "rank": 6
@@ -178,46 +175,20 @@
         "최근(1.2x)",
         "대형(1.3x)"
       ],
-      "note": "강렬한 록 사운드와 폭발적인 보컬이 돋보이는 커버 곡입니다.",
+      "note": "폭발적인 고음과 강렬한 록 사운드가 돋보이는 보컬로이드 커버",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=rKQptWhAvO0",
         "channel": "토키노 메리 TOKINO MARY",
-        "views": 6345399,
-        "subs": 222000
+        "views": 6610221,
+        "subs": 226000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=rKQptWhAvO0",
         "channel": "토키노 메리 TOKINO MARY",
-        "views": 6345399,
-        "subs": 222000
+        "views": 6610221,
+        "subs": 226000
       },
       "rank": 7
-    },
-    {
-      "title": "연애의 조건",
-      "artist": "베스티",
-      "tags": [
-        "아이돌 · 그룹"
-      ],
-      "mult": "1.80x",
-      "badges": [
-        "최근(1.2x)",
-        "다수(1.5x)"
-      ],
-      "note": "상큼하고 경쾌한 안무가 돋보이는 걸그룹 곡입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=cIvTp-6vIiU",
-        "channel": "쭌자카 버스킹 채널",
-        "views": 434478,
-        "subs": 49000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=cIvTp-6vIiU",
-        "channel": "쭌자카 버스킹 채널",
-        "views": 434478,
-        "subs": 49000
-      },
-      "rank": 8
     },
     {
       "title": "Rolling in the Deep",
@@ -231,80 +202,26 @@
         "대형(1.3x)",
         "멜론(1.1x)"
       ],
-      "note": "파워풀한 가창력과 소울풀한 보컬이 빛나는 커버입니다.",
+      "note": "파워풀한 가창력과 소울풀한 보컬이 빛나는 명곡 커버 라이브",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=081R_LxTCpM",
         "channel": "LookSam",
-        "views": 4566000,
-        "subs": 670000
+        "views": 4675565,
+        "subs": 672000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=081R_LxTCpM",
         "channel": "LookSam",
-        "views": 4566000,
-        "subs": 670000
+        "views": 4675565,
+        "subs": 672000
       },
-      "rank": 9
+      "rank": 8
     },
     {
-      "title": "I'm sorry mom",
-      "artist": "Marino",
+      "title": "Drowning",
+      "artist": "WOODZ",
       "tags": [
         "남자 솔로"
-      ],
-      "mult": "1.20x",
-      "badges": [
-        "최근(1.2x)"
-      ],
-      "note": "기타 연주와 함께 잔잔하게 부르는 감성적인 커버 곡입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=mo_GsuszToI",
-        "channel": "Anavisha Bhujel AB",
-        "views": 7675314,
-        "subs": 18200
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=mo_GsuszToI",
-        "channel": "Anavisha Bhujel AB",
-        "views": 7675314,
-        "subs": 18200
-      },
-      "rank": 10
-    },
-    {
-      "title": "거리에서",
-      "artist": "성시경",
-      "tags": [
-        "듀엣 · 팀 합창",
-        "계절 특화"
-      ],
-      "mult": "1.89x",
-      "badges": [
-        "최근(1.2x)",
-        "대형(1.3x)",
-        "계절(1.1x)",
-        "멜론(1.1x)"
-      ],
-      "note": "추운 계절에 잘 어울리는 대표적인 감성 발라드 무대입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=hH2DHxxrfPA",
-        "channel": "KBS Kpop",
-        "views": 3637177,
-        "subs": 10500000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=hH2DHxxrfPA",
-        "channel": "KBS Kpop",
-        "views": 3637177,
-        "subs": 10500000
-      },
-      "rank": 11
-    },
-    {
-      "title": "체포하겠어",
-      "artist": "아일릿",
-      "tags": [
-        "아이돌 · 그룹"
       ],
       "mult": "2.57x",
       "badges": [
@@ -313,72 +230,20 @@
         "다수(1.5x)",
         "멜론(1.1x)"
       ],
-      "note": "경쾌하고 발랄한 매력이 넘치는 아이돌 댄스 곡입니다.",
+      "note": "호소력 짙은 보컬과 애절한 감성이 돋보이는 곡.",
       "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=J8Zzq0vxsz0",
-        "channel": "4X4 CREW [포바이포 크루]",
-        "views": 530083,
-        "subs": 713000
+        "url": "https://www.youtube.com/watch?v=XXtazarBfF4",
+        "channel": "예목(짱목)",
+        "views": 161192,
+        "subs": 109000
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=J8Zzq0vxsz0",
-        "channel": "4X4 CREW [포바이포 크루]",
-        "views": 530083,
-        "subs": 713000
+        "url": "https://www.youtube.com/watch?v=idNgebULN4w",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 41375,
+        "subs": 2330000
       },
-      "rank": 12
-    },
-    {
-      "title": "치이카와 OST",
-      "artist": "치이카와",
-      "tags": [
-        "여자 솔로"
-      ],
-      "mult": "1.56x",
-      "badges": [
-        "최근(1.2x)",
-        "대형(1.3x)"
-      ],
-      "note": "신비롭고 몽환적인 분위기를 자아내는 애니메이션 OST 커버입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=Ax53XN5_jMM",
-        "channel": "토닥토닥ᵗᵒᵈᵃᵏᵗᵒᵈᵃᵏ",
-        "views": 4844237,
-        "subs": 117000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=Ax53XN5_jMM",
-        "channel": "토닥토닥ᵗᵒᵈᵃᵏᵗᵒᵈᵃᵏ",
-        "views": 4844237,
-        "subs": 117000
-      },
-      "rank": 13
-    },
-    {
-      "title": "어디에도",
-      "artist": "엠씨더맥스",
-      "tags": [
-        "남자 솔로"
-      ],
-      "mult": "1.32x",
-      "badges": [
-        "최근(1.2x)",
-        "멜론(1.1x)"
-      ],
-      "note": "고난도 보컬 곡으로 시원한 고음 라이브가 매력적입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=T1RlZ_9cqSs",
-        "channel": "음소개",
-        "views": 6248970,
-        "subs": 38300
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=T1RlZ_9cqSs",
-        "channel": "음소개",
-        "views": 6248970,
-        "subs": 38300
-      },
-      "rank": 14
+      "rank": 9
     },
     {
       "title": "로스트원의 호곡",
@@ -391,20 +256,73 @@
         "최근(1.2x)",
         "대형(1.3x)"
       ],
-      "note": "버츄얼 아티스트의 에너지 넘치는 보컬이 돋보이는 곡입니다.",
+      "note": "속도감 있는 록 사운드와 시원한 고음이 매력적인 보컬 커버",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=liPEQZJLQh4",
         "channel": "아카네 리제 AKANE LIZE",
-        "views": 4216127,
-        "subs": 397000
+        "views": 4639534,
+        "subs": 400000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=liPEQZJLQh4",
         "channel": "아카네 리제 AKANE LIZE",
-        "views": 4216127,
-        "subs": 397000
+        "views": 4639534,
+        "subs": 400000
       },
-      "rank": 15
+      "rank": 10
+    },
+    {
+      "title": "만찬가",
+      "artist": "tuki.",
+      "tags": [
+        "여자 솔로"
+      ],
+      "mult": "1.32x",
+      "badges": [
+        "최근(1.2x)",
+        "멜론(1.1x)"
+      ],
+      "note": "맑고 독특한 음색으로 리스너의 고막을 사로잡는 매력적인 보컬 곡",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=ASQzWFGKY5s",
+        "channel": "썰미닛",
+        "views": 5776825,
+        "subs": 44000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=ASQzWFGKY5s",
+        "channel": "썰미닛",
+        "views": 5776825,
+        "subs": 44000
+      },
+      "rank": 11
+    },
+    {
+      "title": "And July",
+      "artist": "헤이즈",
+      "tags": [
+        "여자 솔로"
+      ],
+      "mult": "1.72x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)",
+        "멜론(1.1x)"
+      ],
+      "note": "아도만의 독특한 보컬 색채로 재해석한 R&B 곡입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=BcjqWNViVU0",
+        "channel": "Ado",
+        "views": 3627255,
+        "subs": 9890000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=BcjqWNViVU0",
+        "channel": "Ado",
+        "views": 3627255,
+        "subs": 9890000
+      },
+      "rank": 12
     },
     {
       "title": "Cruel Summer",
@@ -418,20 +336,20 @@
         "대형(1.3x)",
         "멜론(1.1x)"
       ],
-      "note": "청량한 혼성 보컬 조합으로 색다른 매력을 주는 팝 커버입니다.",
+      "note": "존박과 안유진의 조화로운 보컬이 돋보이는 팝 커버입니다.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=xBNpjVgoZr0",
         "channel": "존이냐박이냐",
-        "views": 3519797,
-        "subs": 838000
+        "views": 3602969,
+        "subs": 853000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=xBNpjVgoZr0",
         "channel": "존이냐박이냐",
-        "views": 3519797,
-        "subs": 838000
+        "views": 3602969,
+        "subs": 853000
       },
-      "rank": 16
+      "rank": 13
     },
     {
       "title": "Walking with you",
@@ -443,24 +361,24 @@
       "badges": [
         "최근(1.2x)"
       ],
-      "note": "허스키한 보컬로 현장 분위기를 압도하는 폭발적인 버스킹입니다.",
+      "note": "허스키한 보컬로 원곡의 감성을 시원하게 터뜨리는 록 곡입니다.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=8C8aKo3hIXo",
         "channel": "썰미닛",
-        "views": 1904550,
-        "subs": 43800
+        "views": 1923500,
+        "subs": 44000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=8C8aKo3hIXo",
         "channel": "썰미닛",
-        "views": 1904550,
-        "subs": 43800
+        "views": 1923500,
+        "subs": 44000
       },
-      "rank": 17
+      "rank": 14
     },
     {
-      "title": "And July",
-      "artist": "헤이즈",
+      "title": "만찬가",
+      "artist": "T-Pazolite",
       "tags": [
         "여자 솔로"
       ],
@@ -469,47 +387,46 @@
         "최근(1.2x)",
         "대형(1.3x)"
       ],
-      "note": "Ado의 독보적인 감성으로 재해석한 매력적인 R&B 곡입니다.",
+      "note": "아이브 가을의 매력적인 음색이 돋보이는 곡입니다.",
       "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=BcjqWNViVU0",
-        "channel": "Ado",
-        "views": 3446254,
-        "subs": 9850000
+        "url": "https://www.youtube.com/watch?v=QsqQRGR_bcQ",
+        "channel": "IVE",
+        "views": 3702328,
+        "subs": 5520000
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=BcjqWNViVU0",
-        "channel": "Ado",
-        "views": 3446254,
-        "subs": 9850000
+        "url": "https://www.youtube.com/watch?v=QsqQRGR_bcQ",
+        "channel": "IVE",
+        "views": 3702328,
+        "subs": 5520000
       },
-      "rank": 18
+      "rank": 15
     },
     {
-      "title": "스즈메",
-      "artist": "RADWIMPS",
+      "title": "제육감",
+      "artist": "Reol",
       "tags": [
         "여자 솔로"
       ],
-      "mult": "1.72x",
+      "mult": "1.56x",
       "badges": [
         "최근(1.2x)",
-        "대형(1.3x)",
-        "멜론(1.1x)"
+        "대형(1.3x)"
       ],
-      "note": "국악 감성을 더해 색다른 매력을 보여주는 스즈메의 국악 커버입니다.",
+      "note": "파워풀한 고음과 리드미컬한 보컬이 매력적인 곡입니다.",
       "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=CSP3OauOwos",
-        "channel": "unlockroom",
-        "views": 2846156,
-        "subs": 121000
+        "url": "https://www.youtube.com/watch?v=MZNKiadMo3U",
+        "channel": "시즈키 토아 SHIZUKI TOA",
+        "views": 3114512,
+        "subs": 114000
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=CSP3OauOwos",
-        "channel": "unlockroom",
-        "views": 2846156,
-        "subs": 121000
+        "url": "https://www.youtube.com/watch?v=MZNKiadMo3U",
+        "channel": "시즈키 토아 SHIZUKI TOA",
+        "views": 3114512,
+        "subs": 114000
       },
-      "rank": 19
+      "rank": 16
     },
     {
       "title": "삐그덕",
@@ -524,104 +441,24 @@
         "다수(1.5x)",
         "멜론(1.1x)"
       ],
-      "note": "감미로운 R&B 감성과 트렌디한 비트가 매력적인 곡입니다.",
+      "note": "크러쉬 특유의 그루브가 살아있는 한강 버스킹 라이브입니다.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=699g5yvb0-g",
         "channel": "Crush",
-        "views": 56921,
-        "subs": 805000
+        "views": 57150,
+        "subs": 806000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=699g5yvb0-g",
         "channel": "Crush",
-        "views": 56921,
-        "subs": 805000
+        "views": 57150,
+        "subs": 806000
       },
-      "rank": 20
+      "rank": 17
     },
     {
-      "title": "第六感",
-      "artist": "Reol",
-      "tags": [
-        "여자 솔로"
-      ],
-      "mult": "1.56x",
-      "badges": [
-        "최근(1.2x)",
-        "대형(1.3x)"
-      ],
-      "note": "시즈키 토아가 파워풀한 보컬로 소화한 강렬한 곡입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=MZNKiadMo3U",
-        "channel": "시즈키 토아 SHIZUKI TOA",
-        "views": 3001141,
-        "subs": 113000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=MZNKiadMo3U",
-        "channel": "시즈키 토아 SHIZUKI TOA",
-        "views": 3001141,
-        "subs": 113000
-      },
-      "rank": 21
-    },
-    {
-      "title": "같은 시간 속의 너",
-      "artist": "나얼",
-      "tags": [
-        "여자 솔로"
-      ],
-      "mult": "1.72x",
-      "badges": [
-        "최근(1.2x)",
-        "대형(1.3x)",
-        "멜론(1.1x)"
-      ],
-      "note": "두 보컬리스트가 서로의 명곡을 재해석한 감성적인 라이브입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=TO9Aw7qXhAg",
-        "channel": "스튜디오:D",
-        "views": 2381445,
-        "subs": 207000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=TO9Aw7qXhAg",
-        "channel": "스튜디오:D",
-        "views": 2381445,
-        "subs": 207000
-      },
-      "rank": 22
-    },
-    {
-      "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
-      "artist": "AKMU",
-      "tags": [
-        "듀엣 · 팀 합창"
-      ],
-      "mult": "1.72x",
-      "badges": [
-        "최근(1.2x)",
-        "대형(1.3x)",
-        "멜론(1.1x)"
-      ],
-      "note": "승민과 한로로가 함께 호흡을 맞춘 감성적인 듀엣 커버입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=dlhI9UxRjvA",
-        "channel": "Stray Kids",
-        "views": 2151742,
-        "subs": 25900000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=dlhI9UxRjvA",
-        "channel": "Stray Kids",
-        "views": 2151742,
-        "subs": 25900000
-      },
-      "rank": 23
-    },
-    {
-      "title": "꿈꾸던 어른이 되었나요",
-      "artist": "김광석",
+      "title": "머무르",
+      "artist": "장한별",
       "tags": [
         "남자 솔로"
       ],
@@ -629,98 +466,20 @@
       "badges": [
         "최근(1.2x)"
       ],
-      "note": "서정적인 가사와 감미로운 보컬이 조화로운 곡입니다.",
+      "note": "호소력 짙은 보컬과 부드러운 감성이 돋보이는 라이브 커버",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=Stadr2gLuKo",
         "channel": "장한별 JANG HAN BYUL",
-        "views": 4280428,
-        "subs": 95100
+        "views": 4770431,
+        "subs": 96000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=Stadr2gLuKo",
         "channel": "장한별 JANG HAN BYUL",
-        "views": 4280428,
-        "subs": 95100
+        "views": 4770431,
+        "subs": 96000
       },
-      "rank": 24
-    },
-    {
-      "title": "晩餐歌",
-      "artist": "tuki.",
-      "tags": [
-        "남자 솔로"
-      ],
-      "mult": "1.72x",
-      "badges": [
-        "최근(1.2x)",
-        "대형(1.3x)",
-        "멜론(1.1x)"
-      ],
-      "note": "리우가 감미로운 목소리로 소화한 트렌디한 일본어 커버곡입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=5IjQNxvrF5s",
-        "channel": "BOYNEXTDOOR",
-        "views": 2051194,
-        "subs": 2720000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=5IjQNxvrF5s",
-        "channel": "BOYNEXTDOOR",
-        "views": 2051194,
-        "subs": 2720000
-      },
-      "rank": 25
-    },
-    {
-      "title": "Walking with you",
-      "artist": "Nakaki",
-      "tags": [
-        "밴드 · 어쿠스틱"
-      ],
-      "mult": "1.20x",
-      "badges": [
-        "최근(1.2x)"
-      ],
-      "note": "청량한 밴드 사운드와 시원한 고음이 돋보이는 곡입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=zsh55v78bVc",
-        "channel": "썰미닛",
-        "views": 918243,
-        "subs": 43800
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=zsh55v78bVc",
-        "channel": "썰미닛",
-        "views": 918243,
-        "subs": 43800
-      },
-      "rank": 26
-    },
-    {
-      "title": "ただ君に晴れ",
-      "artist": "Yorushika",
-      "tags": [
-        "여자 솔로"
-      ],
-      "mult": "1.56x",
-      "badges": [
-        "최근(1.2x)",
-        "대형(1.3x)"
-      ],
-      "note": "츠키의 청순하고 상큼한 보컬이 돋보이는 일본 곡 커버입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=NN_m4mP1HiM",
-        "channel": "Billlie",
-        "views": 2091039,
-        "subs": 862000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=NN_m4mP1HiM",
-        "channel": "Billlie",
-        "views": 2091039,
-        "subs": 862000
-      },
-      "rank": 27
+      "rank": 18
     },
     {
       "title": "FIRESTARTER",
@@ -733,20 +492,74 @@
         "최근(1.2x)",
         "대형(1.3x)"
       ],
-      "note": "강렬한 비트와 힙한 분위기가 살아있는 게임 음악 커버입니다.",
+      "note": "강렬한 비트와 카리스마 넘치는 보컬이 돋보입니다.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=k8twKhEcf34",
         "channel": "Hebi.",
-        "views": 1840428,
-        "subs": 395000
+        "views": 1886230,
+        "subs": 396000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=k8twKhEcf34",
         "channel": "Hebi.",
-        "views": 1840428,
-        "subs": 395000
+        "views": 1886230,
+        "subs": 396000
       },
-      "rank": 28
+      "rank": 19
+    },
+    {
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "tags": [
+        "여자 솔로",
+        "계절 특화"
+      ],
+      "mult": "1.89x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)",
+        "계절(1.1x)",
+        "멜론(1.1x)"
+      ],
+      "note": "효린의 폭발적인 가창력이 빛나는 대표적인 겨울 캐럴입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=1Kzs-W39p_0",
+        "channel": "supershinstudio",
+        "views": 1030823,
+        "subs": 1060000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=1Kzs-W39p_0",
+        "channel": "supershinstudio",
+        "views": 1030823,
+        "subs": 1060000
+      },
+      "rank": 20
+    },
+    {
+      "title": "꿈꾸던 어른이 되었나요",
+      "artist": "박효신",
+      "tags": [
+        "남자 솔로"
+      ],
+      "mult": "1.20x",
+      "badges": [
+        "최근(1.2x)"
+      ],
+      "note": "따뜻하고 감성적인 선율이 인상적인 발라드 곡입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=TQFDKV23G9g",
+        "channel": "한결같은현지네",
+        "views": 2889663,
+        "subs": 27800
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=TQFDKV23G9g",
+        "channel": "한결같은현지네",
+        "views": 2889663,
+        "subs": 27800
+      },
+      "rank": 21
     },
     {
       "title": "남자를 몰라",
@@ -760,103 +573,104 @@
         "대형(1.3x)",
         "멜론(1.1x)"
       ],
-      "note": "이승기만의 감성적인 보컬로 재해석한 대표 록 발라드입니다.",
+      "note": "이승기만의 감미로운 보컬로 재해석한 록 발라드 명곡입니다.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=uaz5FOgGCno",
         "channel": "스튜디오:D",
-        "views": 1155115,
+        "views": 1191802,
         "subs": 207000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=uaz5FOgGCno",
         "channel": "스튜디오:D",
-        "views": 1155115,
+        "views": 1191802,
         "subs": 207000
       },
-      "rank": 29
+      "rank": 22
     },
     {
-      "title": "Dive",
-      "artist": "조현아",
+      "title": "발랄라이카",
+      "artist": "9Lana",
       "tags": [
         "여자 솔로"
+      ],
+      "mult": "1.56x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)"
+      ],
+      "note": "발랄하고 통일감 있는 보컬 매력이 돋보이는 곡입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=8lD-6Xyq4Lg",
+        "channel": "하나코 나나 HANAKO NANA",
+        "views": 1487341,
+        "subs": 235000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=8lD-6Xyq4Lg",
+        "channel": "하나코 나나 HANAKO NANA",
+        "views": 1487341,
+        "subs": 235000
+      },
+      "rank": 23
+    },
+    {
+      "title": "Ob-La-Di, Ob-La-Da",
+      "artist": "The Beatles",
+      "tags": [
+        "밴드 · 어쿠스틱"
       ],
       "mult": "1.20x",
       "badges": [
         "최근(1.2x)"
       ],
-      "note": "조현아의 감미로운 보컬 색깔이 돋보이는 팝송 커버입니다.",
+      "note": "경쾌한 컨트리 스타일로 재해석한 명곡 커버입니다.",
       "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=U64Wt3GQzIY",
-        "channel": "음소개",
-        "views": 2755431,
-        "subs": 38300
+        "url": "https://www.youtube.com/watch?v=6h856Lt6Q90",
+        "channel": "AWINmusic",
+        "views": 2636983,
+        "subs": 23700
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=U64Wt3GQzIY",
-        "channel": "음소개",
-        "views": 2755431,
-        "subs": 38300
+        "url": "https://www.youtube.com/watch?v=6h856Lt6Q90",
+        "channel": "AWINmusic",
+        "views": 2636983,
+        "subs": 23700
       },
-      "rank": 30
-    },
-    {
-      "title": "이미 슬픈 사랑",
-      "artist": "야다",
-      "tags": [
-        "밴드 · 어쿠스틱"
-      ],
-      "mult": "1.72x",
-      "badges": [
-        "최근(1.2x)",
-        "대형(1.3x)",
-        "멜론(1.1x)"
-      ],
-      "note": "폭발적인 고음과 락 밴드 감성의 대표 곡입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=u7r-QpJori8",
-        "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 636993,
-        "subs": 2330000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=u7r-QpJori8",
-        "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 636993,
-        "subs": 2330000
-      },
-      "rank": 31
+      "rank": 24
     },
     {
       "title": "아로하",
       "artist": "쿨",
       "tags": [
-        "듀엣 · 팀 합창"
+        "듀엣 · 팀 합창",
+        "계절 특화"
       ],
-      "mult": "1.72x",
+      "mult": "1.89x",
       "badges": [
         "최근(1.2x)",
         "대형(1.3x)",
+        "계절(1.1x)",
         "멜론(1.1x)"
       ],
-      "note": "따뜻하고 달달한 분위기가 매력적인 리메이크 인기 곡입니다.",
+      "note": "달콤한 보이스가 어우러져 겨울 감성을 채워주는 따뜻한 듀엣 곡.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=C4Ln2StXyiY",
         "channel": "스튜디오:D",
-        "views": 474450,
+        "views": 483034,
         "subs": 207000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=C4Ln2StXyiY",
         "channel": "스튜디오:D",
-        "views": 474450,
+        "views": 483034,
         "subs": 207000
       },
-      "rank": 32
+      "rank": 25
     },
     {
-      "title": "연안부두",
-      "artist": "김트리오",
+      "title": "사랑했어요",
+      "artist": "김현식",
       "tags": [
         "여자 솔로"
       ],
@@ -864,54 +678,52 @@
       "badges": [
         "최근(1.2x)"
       ],
-      "note": "빠른 록 댄스 스타일로 신나게 편곡된 레트로풍 커버입니다.",
+      "note": "서유나의 깊은 감성으로 채운 애절한 발라드 곡입니다.",
       "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=hp602z8Hmmc",
-        "channel": "​화란사운드® | 보컬화란",
-        "views": 1494040,
-        "subs": 23800
+        "url": "https://www.youtube.com/watch?v=v-3-zo09WY0",
+        "channel": "Seoul Beats",
+        "views": 1887945,
+        "subs": 2370
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=hp602z8Hmmc",
-        "channel": "​화란사운드® | 보컬화란",
-        "views": 1494040,
-        "subs": 23800
+        "url": "https://www.youtube.com/watch?v=v-3-zo09WY0",
+        "channel": "Seoul Beats",
+        "views": 1887945,
+        "subs": 2370
       },
-      "rank": 33
+      "rank": 26
     },
     {
-      "title": "사랑은 눈꽃처럼",
-      "artist": "김준수",
+      "title": "체포하겠어",
+      "artist": "아일릿",
       "tags": [
-        "남자 솔로",
-        "계절 특화"
+        "아이돌 · 그룹"
       ],
-      "mult": "1.45x",
+      "mult": "1.56x",
       "badges": [
         "최근(1.2x)",
-        "계절(1.1x)",
-        "멜론(1.1x)"
+        "대형(1.3x)"
       ],
-      "note": "겨울 감성을 자극하는 애절한 발라드 곡입니다.",
+      "note": "상큼하고 경쾌한 매력이 돋보이는 홍대 길거리 커버 댄스 무대.",
       "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=Prr4ZORojfA",
-        "channel": "enterpocket",
-        "views": 657959,
-        "subs": 24000
+        "url": "https://www.youtube.com/watch?v=J8Zzq0vxsz0",
+        "channel": "4X4 CREW [포바이포 크루]",
+        "views": 538698,
+        "subs": 713000
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=Prr4ZORojfA",
-        "channel": "enterpocket",
-        "views": 657959,
-        "subs": 24000
+        "url": "https://www.youtube.com/watch?v=J8Zzq0vxsz0",
+        "channel": "4X4 CREW [포바이포 크루]",
+        "views": 538698,
+        "subs": 713000
       },
-      "rank": 34
+      "rank": 27
     },
     {
       "title": "TOMBOY",
       "artist": "(여자)아이들",
       "tags": [
-        "아이돌 · 그룹"
+        "여자 솔로"
       ],
       "mult": "1.72x",
       "badges": [
@@ -919,23 +731,23 @@
         "대형(1.3x)",
         "멜론(1.1x)"
       ],
-      "note": "민니의 독보적인 음색과 카리스마가 돋보이는 곡입니다.",
+      "note": "민니의 독보적인 음색과 매력을 느낄 수 있는 어쿠스틱 라이브.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=aCOgrm6l1-c",
         "channel": "제이키아웃 JAYKEEOUT",
-        "views": 242650,
+        "views": 247204,
         "subs": 2340000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=aCOgrm6l1-c",
         "channel": "제이키아웃 JAYKEEOUT",
-        "views": 242650,
+        "views": 247204,
         "subs": 2340000
       },
-      "rank": 35
+      "rank": 28
     },
     {
-      "title": "HAN RIVER LIVE SESSION",
+      "title": "نه",
       "artist": "크러쉬",
       "tags": [
         "남자 솔로"
@@ -946,24 +758,24 @@
         "대형(1.3x)",
         "멜론(1.1x)"
       ],
-      "note": "한강을 배경으로 펼쳐지는 감미로운 보컬과 깊은 감성의 라이브.",
+      "note": "한강을 배경으로 펼쳐지는 감미롭고 트렌디한 R&B 라이브.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=3sfCfakp3ho",
         "channel": "Crush",
-        "views": 189174,
-        "subs": 805000
+        "views": 193334,
+        "subs": 806000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=3sfCfakp3ho",
         "channel": "Crush",
-        "views": 189174,
-        "subs": 805000
+        "views": 193334,
+        "subs": 806000
       },
-      "rank": 36
+      "rank": 29
     },
     {
       "title": "My Heart Will Go On",
-      "artist": "Celine Dion",
+      "artist": "셀린 디옹",
       "tags": [
         "밴드 · 어쿠스틱"
       ],
@@ -972,20 +784,20 @@
         "최근(1.2x)",
         "대형(1.3x)"
       ],
-      "note": "바이올린과 드럼 연주로 웅장하게 편곡된 명곡입니다.",
+      "note": "바이올린과 드럼의 웅장한 빌드업이 돋보이는 역대급 버스킹 연주.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=-aonFyYsCtI",
         "channel": "Daily Busking",
-        "views": 333703,
+        "views": 344696,
         "subs": 1950000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=-aonFyYsCtI",
         "channel": "Daily Busking",
-        "views": 333703,
+        "views": 344696,
         "subs": 1950000
       },
-      "rank": 37
+      "rank": 30
     },
     {
       "title": "Pretty Girl",
@@ -998,76 +810,46 @@
         "최근(1.2x)",
         "대형(1.3x)"
       ],
-      "note": "발랄한 보컬 매력이 돋보이는 홍대 버스킹 곡입니다.",
+      "note": "홍대 거리에서 펼쳐진 상큼하고 발랄한 보컬 버스킹.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=FN5okLBDzyU",
         "channel": "하늘석양",
-        "views": 260699,
+        "views": 261581,
         "subs": 124000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=FN5okLBDzyU",
         "channel": "하늘석양",
-        "views": 260699,
+        "views": 261581,
         "subs": 124000
       },
-      "rank": 38
+      "rank": 31
     },
     {
-      "title": "오늘 헤어졌어요",
-      "artist": "윤하",
+      "title": "Walking with you",
+      "artist": "너드커넥션",
       "tags": [
-        "여자 솔로",
-        "계절 특화"
+        "밴드 · 어쿠스틱"
       ],
-      "mult": "1.89x",
+      "mult": "1.32x",
       "badges": [
         "최근(1.2x)",
-        "대형(1.3x)",
-        "계절(1.1x)",
         "멜론(1.1x)"
       ],
-      "note": "애절한 감성과 깊은 여운을 주는 발라드 명곡입니다.",
+      "note": "원곡자 본인이 직접 선보인 폭발적인 라이브와 감성적인 밴드 사운드.",
       "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=7TW6A31G94g",
-        "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 56851,
-        "subs": 2330000
+        "url": "https://www.youtube.com/watch?v=98r8Q0nO3Rk",
+        "channel": "썰미닛",
+        "views": 446913,
+        "subs": 44000
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=7TW6A31G94g",
-        "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 56851,
-        "subs": 2330000
+        "url": "https://www.youtube.com/watch?v=98r8Q0nO3Rk",
+        "channel": "썰미닛",
+        "views": 446913,
+        "subs": 44000
       },
-      "rank": 39
-    },
-    {
-      "title": "그라데이션",
-      "artist": "10CM",
-      "tags": [
-        "여자 솔로"
-      ],
-      "mult": "1.72x",
-      "badges": [
-        "최근(1.2x)",
-        "대형(1.3x)",
-        "멜론(1.1x)"
-      ],
-      "note": "정은지의 맑고 청량한 보컬로 재해석한 산뜻한 설렘 가득한 라이브.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=LTVVOcNmF2M",
-        "channel": "Beginagain 비긴어게인",
-        "views": 96753,
-        "subs": 1970000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=LTVVOcNmF2M",
-        "channel": "Beginagain 비긴어게인",
-        "views": 96753,
-        "subs": 1970000
-      },
-      "rank": 40
+      "rank": 32
     },
     {
       "title": "MEOW",
@@ -1081,20 +863,20 @@
         "대형(1.3x)",
         "멜론(1.1x)"
       ],
-      "note": "트렌디한 비트와 중독성 있는 안무가 매력적인 길거리 커버 댄스.",
+      "note": "홍대 버스킹에서 선보인 신예 걸그룹 미야오의 커버 무대입니다.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=5gR_j933M1Y",
         "channel": "z a m",
-        "views": 67671,
+        "views": 75457,
         "subs": 1180000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=5gR_j933M1Y",
         "channel": "z a m",
-        "views": 67671,
+        "views": 75457,
         "subs": 1180000
       },
-      "rank": 41
+      "rank": 33
     },
     {
       "title": "MAD",
@@ -1107,26 +889,52 @@
         "최근(1.2x)",
         "대형(1.3x)"
       ],
-      "note": "파워풀한 가창력과 흥겨운 국악 멜로디가 조화로운 야외 라이브.",
+      "note": "가수 바다의 파워풀한 가창력이 돋보이는 열정적인 무대입니다.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=YY0NWqgPmWw",
         "channel": "KBS Entertain",
-        "views": 125933,
-        "subs": 5710000
+        "views": 126259,
+        "subs": 5720000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=YY0NWqgPmWw",
         "channel": "KBS Entertain",
-        "views": 125933,
-        "subs": 5710000
+        "views": 126259,
+        "subs": 5720000
       },
-      "rank": 42
+      "rank": 34
     },
     {
-      "title": "비의 랩소디",
-      "artist": "최재훈",
+      "title": "오늘 헤어졌어요",
+      "artist": "윤상",
       "tags": [
         "남자 솔로"
+      ],
+      "mult": "1.56x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)"
+      ],
+      "note": "거리노래방에서 관객의 눈물을 자아낸 감성적인 발라드 무대입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=7TW6A31G94g",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 56931,
+        "subs": 2330000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=7TW6A31G94g",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 56931,
+        "subs": 2330000
+      },
+      "rank": 35
+    },
+    {
+      "title": "Baddie",
+      "artist": "IVE",
+      "tags": [
+        "아이돌 · 그룹"
       ],
       "mult": "1.72x",
       "badges": [
@@ -1134,101 +942,20 @@
         "대형(1.3x)",
         "멜론(1.1x)"
       ],
-      "note": "애절한 가사와 시원한 고음이 인상적인 대표 발라드입니다.",
+      "note": "아이브의 힙하고 강렬한 매력을 살린 홍대 커버 댄스입니다.",
       "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=u1kuSdrgGMI",
-        "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 43800,
-        "subs": 2330000
+        "url": "https://www.youtube.com/watch?v=cyVRsuZOpEY",
+        "channel": "4X4 CREW [포바이포 크루]",
+        "views": 23349,
+        "subs": 713000
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=u1kuSdrgGMI",
-        "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 43800,
-        "subs": 2330000
+        "url": "https://www.youtube.com/watch?v=cyVRsuZOpEY",
+        "channel": "4X4 CREW [포바이포 크루]",
+        "views": 23349,
+        "subs": 713000
       },
-      "rank": 43
-    },
-    {
-      "title": "첫눈처럼 너에게 가겠다",
-      "artist": "에일리",
-      "tags": [
-        "여자 솔로",
-        "계절 특화"
-      ],
-      "mult": "1.89x",
-      "badges": [
-        "최근(1.2x)",
-        "대형(1.3x)",
-        "계절(1.1x)",
-        "멜론(1.1x)"
-      ],
-      "note": "애절한 감성과 폭발적인 가창력이 돋보이는 겨울 스테디셀러 발라드입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=u_roPOUNYrg",
-        "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 13706,
-        "subs": 2330000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=u_roPOUNYrg",
-        "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 13706,
-        "subs": 2330000
-      },
-      "rank": 44
-    },
-    {
-      "title": "SPAGHETTI",
-      "artist": "Blush",
-      "tags": [
-        "아이돌 · 그룹"
-      ],
-      "mult": "1.56x",
-      "badges": [
-        "최근(1.2x)",
-        "대형(1.3x)"
-      ],
-      "note": "발랄한 에너지와 통통 튀는 매력이 돋보이는 홍대 길거리 커버 댄스.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=6sXgBiRD1Vk",
-        "channel": "하늘석양",
-        "views": 74229,
-        "subs": 124000
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=6sXgBiRD1Vk",
-        "channel": "하늘석양",
-        "views": 74229,
-        "subs": 124000
-      },
-      "rank": 45
-    },
-    {
-      "title": "사랑보다 깊은 상처",
-      "artist": "임재범",
-      "tags": [
-        "듀엣 · 팀 합창"
-      ],
-      "mult": "1.32x",
-      "badges": [
-        "최근(1.2x)",
-        "멜론(1.1x)"
-      ],
-      "note": "폭발적인 가창력을 요구하는 명품 듀엣 발라드입니다.",
-      "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=RDAvm07wuj4",
-        "channel": "결정적한번",
-        "views": 228970,
-        "subs": 9580
-      },
-      "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=RDAvm07wuj4",
-        "channel": "결정적한번",
-        "views": 228970,
-        "subs": 9580
-      },
-      "rank": 46
+      "rank": 36
     },
     {
       "title": "우리 왜 헤어져야 해",
@@ -1242,24 +969,24 @@
         "대형(1.3x)",
         "멜론(1.1x)"
       ],
-      "note": "애절한 감성과 호소력 짙은 보컬이 돋보이는 발라드입니다.",
+      "note": "애절한 감성과 뛰어난 가창력이 돋보이는 대표 이별 발라드 곡입니다.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=HotOxvHnlOw",
         "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 22866,
+        "views": 22947,
         "subs": 2330000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=HotOxvHnlOw",
         "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 22866,
+        "views": 22947,
         "subs": 2330000
       },
-      "rank": 47
+      "rank": 37
     },
     {
-      "title": "아이브 룩스 캔 킬",
-      "artist": "아이브",
+      "title": "ATEEZ 곡 모음",
+      "artist": "ATEEZ",
       "tags": [
         "아이돌 · 그룹"
       ],
@@ -1269,45 +996,46 @@
         "대형(1.3x)",
         "멜론(1.1x)"
       ],
-      "note": "트렌디한 비트와 중독성 있는 안무가 특징인 곡입니다.",
+      "note": "파워풀한 퍼포먼스와 에너지가 넘치는 에이티즈 노래 커버입니다.",
       "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=cyVRsuZOpEY",
-        "channel": "4X4 CREW [포바이포 크루]",
-        "views": 22793,
-        "subs": 713000
+        "url": "https://www.youtube.com/watch?v=vwUfzgGx6Bo",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 22554,
+        "subs": 2330000
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=cyVRsuZOpEY",
-        "channel": "4X4 CREW [포바이포 크루]",
-        "views": 22793,
-        "subs": 713000
+        "url": "https://www.youtube.com/watch?v=vwUfzgGx6Bo",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 22554,
+        "subs": 2330000
       },
-      "rank": 48
+      "rank": 38
     },
     {
-      "title": "꿈꾸던 어른이 되었나요?",
-      "artist": "머무르",
+      "title": "Sweet",
+      "artist": "아유무 이마즈",
       "tags": [
-        "밴드 · 어쿠스틱"
+        "남자 솔로"
       ],
-      "mult": "1.20x",
+      "mult": "1.56x",
       "badges": [
-        "최근(1.2x)"
+        "최근(1.2x)",
+        "대형(1.3x)"
       ],
-      "note": "감성적인 가사와 잔잔한 멜로디가 인상적인 곡입니다.",
+      "note": "비 내리는 날 한강에서 펼쳐진 감미로운 싱어송라이터 버스킹입니다.",
       "top_view_cover": {
-        "url": "https://www.youtube.com/watch?v=UIT6TmPksgo",
-        "channel": "내멋대로직캠 쇼츠",
-        "views": 362290,
-        "subs": 2860
+        "url": "https://www.youtube.com/watch?v=niUhHI-BYhI",
+        "channel": "디스패치 / Dispatch",
+        "views": 53022,
+        "subs": 2160000
       },
       "top_sub_cover": {
-        "url": "https://www.youtube.com/watch?v=UIT6TmPksgo",
-        "channel": "내멋대로직캠 쇼츠",
-        "views": 362290,
-        "subs": 2860
+        "url": "https://www.youtube.com/watch?v=niUhHI-BYhI",
+        "channel": "디스패치 / Dispatch",
+        "views": 53022,
+        "subs": 2160000
       },
-      "rank": 49
+      "rank": 39
     },
     {
       "title": "열애중",
@@ -1321,18 +1049,282 @@
         "대형(1.3x)",
         "멜론(1.1x)"
       ],
-      "note": "폭발적인 고음과 애절한 감성이 돋보이는 발라드 명곡이다.",
+      "note": "애절한 감성과 폭발적인 고음이 돋보이는 대표 이별 발라드 곡입니다.",
       "top_view_cover": {
         "url": "https://www.youtube.com/watch?v=tkjWWohZFd4",
         "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 21835,
+        "views": 21954,
         "subs": 2330000
       },
       "top_sub_cover": {
         "url": "https://www.youtube.com/watch?v=tkjWWohZFd4",
         "channel": "창현거리노래방 Korea Street Karaoke",
-        "views": 21835,
+        "views": 21954,
         "subs": 2330000
+      },
+      "rank": 40
+    },
+    {
+      "title": "기다린 만큼, 더",
+      "artist": "검정치마",
+      "tags": [
+        "밴드 · 어쿠스틱"
+      ],
+      "mult": "1.72x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)",
+        "멜론(1.1x)"
+      ],
+      "note": "따뜻하고 감미로운 멜로디가 인상적인 인기 인디 발라드 곡입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=3BH6-3Agaa4",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 21730,
+        "subs": 2330000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=3BH6-3Agaa4",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 21730,
+        "subs": 2330000
+      },
+      "rank": 41
+    },
+    {
+      "title": "고해",
+      "artist": "임재범",
+      "tags": [
+        "남자 솔로"
+      ],
+      "mult": "1.72x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)",
+        "멜론(1.1x)"
+      ],
+      "note": "남성들의 노래방 애창곡이자 폭발적인 가창력을 요구하는 명곡입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=NYCthHwjGeo",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 21118,
+        "subs": 2330000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=NYCthHwjGeo",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 21118,
+        "subs": 2330000
+      },
+      "rank": 42
+    },
+    {
+      "title": "꽃길",
+      "artist": "장윤정",
+      "tags": [
+        "여자 솔로"
+      ],
+      "mult": "1.56x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)"
+      ],
+      "note": "거리노래방에서 흥겹게 열창한 트로트 명곡 무대입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=3pktvUK8Zfo",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 49097,
+        "subs": 2330000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=3pktvUK8Zfo",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 49097,
+        "subs": 2330000
+      },
+      "rank": 43
+    },
+    {
+      "title": "스물다섯, 스물하나",
+      "artist": "자우림",
+      "tags": [
+        "밴드 · 어쿠스틱"
+      ],
+      "mult": "1.72x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)",
+        "멜론(1.1x)"
+      ],
+      "note": "청춘의 아련한 추억을 떠올리게 하는 서정적인 모던록 곡입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=R5Whgi8Mx68",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 19744,
+        "subs": 2330000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=R5Whgi8Mx68",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 19744,
+        "subs": 2330000
+      },
+      "rank": 44
+    },
+    {
+      "title": "미아",
+      "artist": "박효신",
+      "tags": [
+        "남자 솔로"
+      ],
+      "mult": "1.56x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)"
+      ],
+      "note": "어린 나이가 믿기지 않는 놀라운 가창력을 보여준 신동의 무대입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=gxp3wY3JDYE",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 43317,
+        "subs": 2330000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=gxp3wY3JDYE",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 43317,
+        "subs": 2330000
+      },
+      "rank": 45
+    },
+    {
+      "title": "멸종위기사랑",
+      "artist": "이준영",
+      "tags": [
+        "남자 솔로"
+      ],
+      "mult": "1.20x",
+      "badges": [
+        "최근(1.2x)"
+      ],
+      "note": "흥겨운 에너지가 가득 전해지는 군 행사 버스킹 무대.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=s0C6OHSqfgw",
+        "channel": "쭌바라기",
+        "views": 313897,
+        "subs": 5570
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=s0C6OHSqfgw",
+        "channel": "쭌바라기",
+        "views": 313897,
+        "subs": 5570
+      },
+      "rank": 46
+    },
+    {
+      "title": "그때 헤어지면 돼",
+      "artist": "로이킴",
+      "tags": [
+        "남자 솔로"
+      ],
+      "mult": "1.72x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)",
+        "멜론(1.1x)"
+      ],
+      "note": "부드러운 음색과 가슴을 적시는 감미로운 발라드 선곡입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=DnFOWKBlMA0",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 17075,
+        "subs": 2330000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=DnFOWKBlMA0",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 17075,
+        "subs": 2330000
+      },
+      "rank": 47
+    },
+    {
+      "title": "니소식",
+      "artist": "송하예",
+      "tags": [
+        "여자 솔로"
+      ],
+      "mult": "1.72x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)",
+        "멜론(1.1x)"
+      ],
+      "note": "애절한 가사와 호소력 짙은 보컬이 돋보이는 이별 발라드 곡입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=dfGNoqBOJVw",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 14482,
+        "subs": 2330000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=dfGNoqBOJVw",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 14482,
+        "subs": 2330000
+      },
+      "rank": 48
+    },
+    {
+      "title": "서른 즈음에",
+      "artist": "김광석",
+      "tags": [
+        "남자 솔로"
+      ],
+      "mult": "1.72x",
+      "badges": [
+        "최근(1.2x)",
+        "대형(1.3x)",
+        "멜론(1.1x)"
+      ],
+      "note": "지나간 시간에 대한 묵직한 여운을 주는 포크 명곡입니다.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=UMJpI7H27X0",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 13541,
+        "subs": 2330000
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=UMJpI7H27X0",
+        "channel": "창현거리노래방 Korea Street Karaoke",
+        "views": 13541,
+        "subs": 2330000
+      },
+      "rank": 49
+    },
+    {
+      "title": "사랑보다 깊은 상처",
+      "artist": "임재범",
+      "tags": [
+        "듀엣 · 팀 합창"
+      ],
+      "mult": "1.20x",
+      "badges": [
+        "최근(1.2x)"
+      ],
+      "note": "관객과 함께 호흡을 맞추며 부르는 감동적인 듀엣 버스킹.",
+      "top_view_cover": {
+        "url": "https://www.youtube.com/watch?v=RDAvm07wuj4",
+        "channel": "결정적한번",
+        "views": 229398,
+        "subs": 10200
+      },
+      "top_sub_cover": {
+        "url": "https://www.youtube.com/watch?v=RDAvm07wuj4",
+        "channel": "결정적한번",
+        "views": 229398,
+        "subs": 10200
       },
       "rank": 50
     }
